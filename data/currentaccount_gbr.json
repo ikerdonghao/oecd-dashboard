@@ -6,12 +6,13 @@
  "unit": "%",
  "decimals": 1,
  "direction_good": "up",
+ "freq": "Q",
  "latest": {
   "period": "2026-Q2",
   "value": -2.53202184459544
  },
  "change_vs_prev": 0.1724632211919297,
- "change_vs_year_ago": 1.5599125664632902,
+ "change_vs_year_ago": 0.8307439838295498,
  "series": [
   {
    "period": "2017-Q2",

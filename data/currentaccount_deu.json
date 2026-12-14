@@ -6,12 +6,13 @@
  "unit": "%",
  "decimals": 1,
  "direction_good": "up",
+ "freq": "Q",
  "latest": {
   "period": "2026-Q2",
-  "value": 4.86479461049827
+  "value": 4.86542934805908
  },
- "change_vs_prev": 0.6267826083233405,
- "change_vs_year_ago": -0.22172715094083983,
+ "change_vs_prev": 0.6272273104995696,
+ "change_vs_year_ago": 0.2943161434866104,
  "series": [
   {
    "period": "2017-Q2",
@@ -155,11 +156,11 @@
   },
   {
    "period": "2026-Q1",
-   "value": 4.23801200217493
+   "value": 4.23820203755951
   },
   {
    "period": "2026-Q2",
-   "value": 4.86479461049827
+   "value": 4.86542934805908
   }
  ]
 }

@@ -8,16 +8,12 @@
  "direction_good": "down",
  "freq": "M",
  "latest": {
-  "period": "2026-10",
+  "period": "2026-11",
   "value": 0.1
  },
- "change_vs_prev": 0.1,
- "change_vs_year_ago": -0.3666667,
+ "change_vs_prev": 0.0,
+ "change_vs_year_ago": -0.1,
  "series": [
-  {
-   "period": "2023-10",
-   "value": 0.5
-  },
   {
    "period": "2023-11",
    "value": 0.6333333
@@ -160,6 +156,10 @@
   },
   {
    "period": "2026-10",
+   "value": 0.1
+  },
+  {
+   "period": "2026-11",
    "value": 0.1
   }
  ]
