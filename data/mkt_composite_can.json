@@ -9,10 +9,10 @@
  "freq": "M",
  "latest": {
   "period": "2026-12",
-  "value": 34956.55859375
+  "value": 35460.25
  },
- "change_vs_prev": 5.7578125,
- "change_vs_year_ago": 3243.7578125,
+ "change_vs_prev": 509.44921875,
+ "change_vs_year_ago": 3747.44921875,
  "series": [
   {
    "period": "2023-12",
@@ -160,7 +160,7 @@
   },
   {
    "period": "2026-12",
-   "value": 34956.55859375
+   "value": 35460.25
   }
  ]
 }
